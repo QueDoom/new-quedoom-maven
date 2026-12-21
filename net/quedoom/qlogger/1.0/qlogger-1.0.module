@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.quedoom",
+    "module": "qlogger",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qlogger-1.0.jar",
+          "url": "qlogger-1.0.jar",
+          "size": 13971,
+          "sha512": "fd39b8366ae29340777c20df523ac82501e2ea8a25fa4b33dd20b04c1970d8db1926a5e338bb5e381d1c929ebd55641d03b338f32d788ef6de5a70609f8ddb8f",
+          "sha256": "22cd1b6e6787a68e30c0ee999e2a5abba8f2b206e4c734c06fef9ccd9847218e",
+          "sha1": "adf758d070c4ba943ef0fa3d02a31de8033e1b4a",
+          "md5": "2bc4b093214c0637aef83aae61777d6b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qlogger-1.0.jar",
+          "url": "qlogger-1.0.jar",
+          "size": 13971,
+          "sha512": "fd39b8366ae29340777c20df523ac82501e2ea8a25fa4b33dd20b04c1970d8db1926a5e338bb5e381d1c929ebd55641d03b338f32d788ef6de5a70609f8ddb8f",
+          "sha256": "22cd1b6e6787a68e30c0ee999e2a5abba8f2b206e4c734c06fef9ccd9847218e",
+          "sha1": "adf758d070c4ba943ef0fa3d02a31de8033e1b4a",
+          "md5": "2bc4b093214c0637aef83aae61777d6b"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "qlogger-1.0-all.jar",
+          "url": "qlogger-1.0-all.jar",
+          "size": 1884174,
+          "sha512": "6c8b756b4e0f324e3bad453df90c9cb8d72cc5e1bbf3e6f2f07192cf91939f3a7d04a681bbb223f588755f0f28e7e9606f1876c4d5484e5ed2f64e6a701429af",
+          "sha256": "e4216ce2c801b9641d6598acc024337219c09c7028777f2eaf634396e6d756eb",
+          "sha1": "2383fb4baa3814c71fe584ab68511505bb6ac18e",
+          "md5": "738f678c87dcf6444a31376ee30eb520"
+        }
+      ]
+    }
+  ]
+}
