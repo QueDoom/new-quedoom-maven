@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.quedoom",
+    "module": "qbotlib",
+    "version": "1.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qbotlib-1.1.1.jar",
+          "url": "qbotlib-1.1.1.jar",
+          "size": 481156,
+          "sha512": "e7d61130b78140612cd963672cc8bc4668e6e2351b10bed601220c300dd8d3405de05aa747d59bc07eaa72a6df3d1f16c3495ca52d01330048bf0dc55de1e411",
+          "sha256": "1473ec96f72dc2f89c4b0f66283ade9d1cf2b479e9cb93b598760576a3ee5118",
+          "sha1": "2c2f78806448bbdebf88593e7f6e7548d20cb310",
+          "md5": "27c11ec2c20fca973d27e6120ed94fad"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.discord4j",
+          "module": "discord4j-core",
+          "version": {
+            "requires": "3.3.0"
+          }
+        },
+        {
+          "group": "net.quedoom",
+          "module": "qlogger",
+          "version": {
+            "requires": "1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "qbotlib-1.1.1.jar",
+          "url": "qbotlib-1.1.1.jar",
+          "size": 481156,
+          "sha512": "e7d61130b78140612cd963672cc8bc4668e6e2351b10bed601220c300dd8d3405de05aa747d59bc07eaa72a6df3d1f16c3495ca52d01330048bf0dc55de1e411",
+          "sha256": "1473ec96f72dc2f89c4b0f66283ade9d1cf2b479e9cb93b598760576a3ee5118",
+          "sha1": "2c2f78806448bbdebf88593e7f6e7548d20cb310",
+          "md5": "27c11ec2c20fca973d27e6120ed94fad"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "qbotlib-1.1.1-sources.jar",
+          "url": "qbotlib-1.1.1-sources.jar",
+          "size": 78912,
+          "sha512": "0a55f6e93a7b7c6123202efe206ae9d26c8015ec2586a96d8e729bdfdd573d0f573e11b10e0741f5a81cc46ed5fe2998332f53de15cc8e99a5be87582707dbfa",
+          "sha256": "9ef667c34cd28182cbde7622c349c5e0f9bff7f1479ba2efc464a8ffc81001be",
+          "sha1": "90fabdcf6c866f0c709a7c9149fb4094711c6abc",
+          "md5": "8996fbb0882c5d0421fc2e7612ad8b8b"
+        }
+      ]
+    }
+  ]
+}
