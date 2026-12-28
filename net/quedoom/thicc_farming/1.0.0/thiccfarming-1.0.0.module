@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.quedoom.thicc_farming",
+    "module": "thiccfarming",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "thiccfarming-1.0.0.jar",
+          "url": "thiccfarming-1.0.0.jar",
+          "size": 241334,
+          "sha512": "a7e7e51eab8f17249fe5021c52a4c61d2d4a67d74141d81a9cf1602417dc9d2955157c91bd52f39ee38c0a4d85ed16c49a121ccbe406f30c3049a0feda351036",
+          "sha256": "940f09ced1474e5ebf1e391b0ade1619050001db0f59b2fedb88a0dcf9056136",
+          "sha1": "2fa381add297d3bc8ced3c5d2d2a72808dc47f06",
+          "md5": "2c6f77b7a40cfbd837f897306b1ffcd3"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.155.3+26.1.2"
+          }
+        },
+        {
+          "group": "maven.modrinth",
+          "module": "quet",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "maven.modrinth",
+          "module": "tough-as-nails",
+          "version": {
+            "requires": "21.11.0.6-fabric"
+          }
+        },
+        {
+          "group": "com.terraformersmc",
+          "module": "modmenu",
+          "version": {
+            "requires": "18.0.2"
+          }
+        },
+        {
+          "group": "maven.modrinth",
+          "module": "modmenu-badges-lib",
+          "version": {
+            "requires": "2026.3.1"
+          }
+        },
+        {
+          "group": "net.darkhax.pricklemc",
+          "module": "prickle-fabric-26.1.2",
+          "version": {
+            "requires": "26.1.2.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "thiccfarming-1.0.0.jar",
+          "url": "thiccfarming-1.0.0.jar",
+          "size": 241334,
+          "sha512": "a7e7e51eab8f17249fe5021c52a4c61d2d4a67d74141d81a9cf1602417dc9d2955157c91bd52f39ee38c0a4d85ed16c49a121ccbe406f30c3049a0feda351036",
+          "sha256": "940f09ced1474e5ebf1e391b0ade1619050001db0f59b2fedb88a0dcf9056136",
+          "sha1": "2fa381add297d3bc8ced3c5d2d2a72808dc47f06",
+          "md5": "2c6f77b7a40cfbd837f897306b1ffcd3"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "thiccfarming-1.0.0-sources.jar",
+          "url": "thiccfarming-1.0.0-sources.jar",
+          "size": 172349,
+          "sha512": "b249b74d50ab8b2c3dd2d1f714f1c7630b92b7c3f9e91ed3010ab4f231070fdd7679b5b70eb52cbad5e0d858688a3fd7b04a0ee1d77f2cd93572a21309da7784",
+          "sha256": "7e0d4515971fb2aa8da9b17003b11b07579865b84cdf3a11e00beba8b6a71ded",
+          "sha1": "2dca43fba05b87a9c131935e87927fc21d63caa4",
+          "md5": "ea5f2608f6954d9c4d29e0b4794ffe8e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "thiccfarming-1.0.0-javadoc.jar",
+          "url": "thiccfarming-1.0.0-javadoc.jar",
+          "size": 4397035,
+          "sha512": "74b0e80980c828a995bdb724ec9c3b9285cb3b72705d9b990f8b0c52100312df41e8e08d092cac59722b7934b4add7680b8de91982a5215e2d82de21f759d9f8",
+          "sha256": "f538e9074e9133d32a719c0dd98c7d518e4cf6b93d6299523c2dad90dc1c6835",
+          "sha1": "6a016c31db4c6e001a168ab2a3632f28016e8435",
+          "md5": "80c095b74048d2a313fbe895a29deea6"
+        }
+      ]
+    }
+  ]
+}
